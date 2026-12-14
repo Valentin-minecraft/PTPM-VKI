@@ -1,0 +1,1 @@
+2026-12-15 05:30:35 | INFO     | registration | УСПЕХ | параметры={'login': 'john_doe', 'password': 'masked:9e1e552d5ea339dc11a10f155ace963811aa07b724105fa0e468388e8bdee32f', 'confirm': 'masked:9e1e552d5ea339dc11a10f155ace963811aa07b724105fa0e468388e8bdee32f'} | результат=пользователь зарегистрирован
